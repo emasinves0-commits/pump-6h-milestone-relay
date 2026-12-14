@@ -44,6 +44,17 @@ fresh broad surge.
 - **Guardrail probes** — tiny round trips on deep, quiet
   curves keep the coin count ahead of the 20-coin bar.
 
+Parameters were chosen on seven overlapping 6h windows of
+the dev tape by mean/median/worst net PnL (not by dev score),
+because the final window is unseen: mean +2.05 SOL, median
++0.83, worst -0.47, 5/7 windows positive, max drawdown 8.1%,
+at least 29 coins round-tripped in every window. Removing
+the milestone relay collapses the window mean to +0.56 SOL,
+so the relay is the load-bearing piece. Official dev grade:
++0.478 SOL, 197 fills over 60 coins, max drawdown 10.5%,
+guardrails met, still positive at 2x fees (+0.265 SOL),
+regrade reproduced byte for byte.
+
 Deterministic by construction: no clock, no environment, no
 randomness; identical input produces identical orders byte
 for byte, under Node 22 and Bun alike.
